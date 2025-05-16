@@ -1,5 +1,3 @@
-# Virto Commerce Developer Skills Assessment Checklist
-
 This assessment evaluates a developer’s proficiency in key skills required for Virto Commerce backend development. Results can be used for building personalized training programs.
 
 ## Instructions
